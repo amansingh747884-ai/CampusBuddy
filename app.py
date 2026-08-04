@@ -8,9 +8,20 @@ from langchain_core.messages import HumanMessage, AIMessage, SystemMessage
 # -------------------------
 # Load API Key
 # -------------------------
+# -------------------------
+# Load API Key
+# -------------------------
+# -------------------------
+# Load API Key
+# -------------------------
 load_dotenv()
+
 api_key = os.getenv("MISTRAL_API_KEY")
 
+try:
+    api_key = st.secrets["MISTRAL_API_KEY"]
+except Exception:
+    pass
 # -------------------------
 # Page Config
 # -------------------------
